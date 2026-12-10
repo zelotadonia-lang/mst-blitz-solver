@@ -47,7 +47,8 @@ def solve():
         need = n - 1
 
         if m > 2 * n:
-            order = sorted(range(m), key=ws.__getitem__)
+            order = list(range(m))
+            order.sort(key=ws.__getitem__)
             for i in order:
                 u = us[i]
                 v = vs[i]
